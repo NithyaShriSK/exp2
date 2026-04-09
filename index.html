@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neon RPS Arena</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <main class="app-card">
+    <h1>Rock Paper Scissor</h1>
+    <p class="subtitle">Type your move or tap a button. First to 5 wins.</p>
+
+    <section class="scoreboard" aria-label="Scoreboard">
+      <div class="score-box">
+        <span class="label">You</span>
+        <span id="userScore" class="score">0</span>
+      </div>
+      <div class="score-box">
+        <span class="label">Computer</span>
+        <span id="cpuScore" class="score">0</span>
+      </div>
+    </section>
+
+    <section class="arena">
+      <div class="hand-panel">
+        <span class="panel-title">Your Move</span>
+        <div id="userHand" class="hand">?</div>
+      </div>
+      <div class="vs">VS</div>
+      <div class="hand-panel">
+        <span class="panel-title">Computer</span>
+        <div id="cpuHand" class="hand">?</div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <div class="btn-row">
+        <button class="move-btn" data-move="rock" type="button">Rock</button>
+        <button class="move-btn" data-move="paper" type="button">Paper</button>
+        <button class="move-btn" data-move="scissor" type="button">Scissor</button>
+      </div>
+
+      <form id="inputForm" class="input-row">
+        <input
+          id="choiceInput"
+          type="text"
+          placeholder="Enter rock, paper, or scissor"
+          autocomplete="off"
+          aria-label="Your choice"
+        >
+        <button type="submit" class="play-btn">Play</button>
+      </form>
+    </section>
+
+    <p id="message" class="message" aria-live="polite">Choose your move to start the game.</p>
+    <button id="resetBtn" class="reset-btn" type="button">Reset Game</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
